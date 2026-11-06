@@ -1,0 +1,67 @@
+{
+  "varietes": [
+    {
+      "nom": "Chemlali",
+      "region": "Sfax · Centre & Sud",
+      "rendement": "18 – 22 %",
+      "maturite": "Novembre – janvier",
+      "usage": "Huile",
+      "couleur": "v_chemlali",
+      "description": "La variété reine de Tunisie : plus de 70 % du verger national. Petits fruits, arbre rustique qui supporte la sécheresse. Huile douce et fruitée."
+    },
+    {
+      "nom": "Chétoui",
+      "region": "Nord · Béja, Bizerte",
+      "rendement": "20 – 25 %",
+      "maturite": "Octobre – décembre",
+      "usage": "Huile",
+      "couleur": "v_chetoui",
+      "description": "Huile ardente, amère et piquante, très riche en polyphénols. Se conserve longtemps : idéale pour la 3oula de la famille."
+    },
+    {
+      "nom": "Oueslati",
+      "region": "Centre-Ouest · Kairouan, Siliana",
+      "rendement": "19 – 23 %",
+      "maturite": "Novembre – décembre",
+      "usage": "Huile",
+      "couleur": "v_oueslati",
+      "description": "Variété du centre, arbre vigoureux. Huile équilibrée aux notes d'herbe fraîche, très appréciée des moulins de la région."
+    },
+    {
+      "nom": "Zalmati",
+      "region": "Sud · Zarzis, Médenine",
+      "rendement": "20 – 24 %",
+      "maturite": "Octobre – novembre",
+      "usage": "Huile",
+      "couleur": "v_zalmati",
+      "description": "Adaptée au climat aride du sud. Huile fine et légère, récoltée tôt dans la saison."
+    },
+    {
+      "nom": "Zarrazi",
+      "region": "Sud · Zarzis",
+      "rendement": "16 – 20 %",
+      "maturite": "Novembre",
+      "usage": "Huile & table",
+      "couleur": "v_zarrazi",
+      "description": "Fruit moyen à double usage : se presse ou se prépare en olives de table. Bonne résistance au vent."
+    },
+    {
+      "nom": "Gerboui",
+      "region": "Nord-Ouest · Le Kef",
+      "rendement": "17 – 21 %",
+      "maturite": "Novembre – décembre",
+      "usage": "Huile",
+      "couleur": "v_gerboui",
+      "description": "Variété des zones fraîches et des hauteurs. Huile verte, légèrement amère, aux arômes d'artichaut."
+    },
+    {
+      "nom": "Meski",
+      "region": "Nord · Cap Bon",
+      "rendement": "12 – 16 %",
+      "maturite": "Septembre – octobre",
+      "usage": "Table",
+      "couleur": "v_meski",
+      "description": "La grosse olive de table tunisienne, charnue et douce. Peu d'huile : on la vend fraîche ou on la prépare en saumure."
+    }
+  ]
+}
