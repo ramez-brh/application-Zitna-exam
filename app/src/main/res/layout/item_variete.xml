@@ -1,0 +1,70 @@
+<?xml version="1.0" encoding="utf-8"?>
+<com.google.android.material.card.MaterialCardView xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    style="@style/Carte"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <FrameLayout
+            android:id="@+id/vPastille"
+            android:layout_width="52dp"
+            android:layout_height="52dp"
+            android:background="@drawable/bg_cercle_olive">
+
+            <ImageView
+                android:layout_width="30dp"
+                android:layout_height="30dp"
+                android:layout_gravity="center"
+                android:contentDescription="@null"
+                android:src="@drawable/ic_olive" />
+        </FrameLayout>
+
+        <TextView
+            android:id="@+id/tvVarieteNom"
+            style="@style/Texte.Titre"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="12dp"
+            android:textSize="18sp"
+            tools:text="Chemlali" />
+
+        <TextView
+            android:id="@+id/tvVarieteRegion"
+            style="@style/Texte.Corps"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:lines="2"
+            android:textSize="12sp"
+            tools:text="Sfax · Centre &amp; Sud" />
+
+        <TextView
+            android:id="@+id/tvVarieteRendement"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:background="@drawable/bg_puce_or"
+            android:fontFamily="sans-serif-medium"
+            android:paddingStart="10dp"
+            android:paddingTop="3dp"
+            android:paddingEnd="10dp"
+            android:paddingBottom="3dp"
+            android:textColor="@color/or_fonce"
+            android:textSize="12sp"
+            tools:text="18 – 22 %" />
+
+        <TextView
+            android:id="@+id/tvVarieteUsage"
+            style="@style/Texte.Etiquette"
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="8dp"
+            tools:text="Huile" />
+    </LinearLayout>
+</com.google.android.material.card.MaterialCardView>
