@@ -1,0 +1,18 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">Zitna</string>
+    <string name="app_name_ar">زيتنا</string>
+    <string name="slogan">Le carnet de saison de vos oliviers</string>
+    <plurals name="nb_parcelles">
+        <item quantity="one">%d parcelle</item>
+        <item quantity="other">%d parcelles</item>
+    </plurals>
+    <plurals name="nb_passages">
+        <item quantity="one">%d passage au moulin</item>
+        <item quantity="other">%d passages au moulin</item>
+    </plurals>
+    <plurals name="nb_jarres">
+        <item quantity="one">%d jarre</item>
+        <item quantity="other">%d jarres</item>
+    </plurals>
+</resources>

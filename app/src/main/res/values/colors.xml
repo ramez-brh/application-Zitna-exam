@@ -1,0 +1,33 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Identité Zitna : vert olivier, or de l'huile, terre cuite des jarres -->
+    <color name="olive">#3E5B2E</color>
+    <color name="olive_nuit">#22381C</color>
+    <color name="olive_clair">#E8EEDC</color>
+    <color name="olive_moyen">#7E9A5A</color>
+    <color name="or_huile">#D4A72C</color>
+    <color name="or_fonce">#A97F12</color>
+    <color name="or_clair">#FBF1D2</color>
+    <color name="terre">#B65F35</color>
+    <color name="terre_clair">#F6E3D6</color>
+    <color name="fond">#F6F4EC</color>
+    <color name="carte">#FFFFFF</color>
+    <color name="encre">#1F2A1A</color>
+    <color name="gris">#6F7766</color>
+    <color name="gris_clair">#A3A897</color>
+    <color name="bordure">#E3E0D3</color>
+    <color name="succes">#3F8F4F</color>
+    <color name="succes_clair">#E1F0E3</color>
+    <color name="danger">#C0442C</color>
+    <color name="danger_clair">#F8E1DC</color>
+    <color name="blanc">#FFFFFF</color>
+    <color name="blanc_20">#33FFFFFF</color>
+    <color name="blanc_70">#B3FFFFFF</color>
+    <color name="v_chemlali">#7A9A3A</color>
+    <color name="v_chetoui">#3E6B3A</color>
+    <color name="v_oueslati">#9C8A2E</color>
+    <color name="v_zalmati">#5E8C6A</color>
+    <color name="v_zarrazi">#8A6F3A</color>
+    <color name="v_gerboui">#4F7A7A</color>
+    <color name="v_meski">#A0A83E</color>
+</resources>
