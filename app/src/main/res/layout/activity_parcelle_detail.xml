@@ -17,165 +17,185 @@
             android:layout_height="wrap_content"
             android:orientation="vertical">
 
-            <LinearLayout
-                android:id="@+id/enteteDetail"
+            <FrameLayout
+                android:id="@+id/cadreEntete"
                 android:layout_width="match_parent"
                 android:layout_height="wrap_content"
-                android:background="@drawable/bg_entete"
-                android:orientation="vertical"
-                android:padding="20dp">
+                android:background="@drawable/bg_entete">
+
+                <!-- Photo de la variété, recouverte d'un voile à sa couleur pour garder le texte lisible -->
+                <ImageView
+                    android:id="@+id/ivEntete"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:contentDescription="@null"
+                    android:scaleType="centerCrop" />
+
+                <View
+                    android:id="@+id/vVoile"
+                    android:layout_width="match_parent"
+                    android:layout_height="match_parent"
+                    android:background="@color/olive_nuit" />
 
                 <LinearLayout
+                    android:id="@+id/enteteDetail"
                     android:layout_width="match_parent"
                     android:layout_height="wrap_content"
-                    android:orientation="horizontal">
+                    android:orientation="vertical"
+                    android:padding="20dp">
 
-                    <ImageButton
-                        android:id="@+id/btnRetour"
-                        style="@style/BoutonRond"
-                        android:contentDescription="Retour"
-                        android:src="@drawable/ic_back" />
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:orientation="horizontal">
 
-                    <Space
-                        android:layout_width="0dp"
-                        android:layout_height="0dp"
-                        android:layout_weight="1" />
+                        <ImageButton
+                            android:id="@+id/btnRetour"
+                            style="@style/BoutonRond"
+                            android:contentDescription="Retour"
+                            android:src="@drawable/ic_back" />
 
-                    <ImageButton
-                        android:id="@+id/btnModifier"
-                        style="@style/BoutonRond"
-                        android:contentDescription="Modifier"
-                        android:src="@drawable/ic_edit" />
+                        <Space
+                            android:layout_width="0dp"
+                            android:layout_height="0dp"
+                            android:layout_weight="1" />
 
-                    <ImageButton
-                        android:id="@+id/btnSupprimer"
-                        style="@style/BoutonRond"
-                        android:layout_marginStart="10dp"
-                        android:contentDescription="Supprimer"
-                        android:src="@drawable/ic_delete" />
-                </LinearLayout>
+                        <ImageButton
+                            android:id="@+id/btnModifier"
+                            style="@style/BoutonRond"
+                            android:contentDescription="Modifier"
+                            android:src="@drawable/ic_edit" />
 
-                <TextView
-                    android:id="@+id/tvVariete"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="18dp"
-                    android:background="@drawable/bg_puce_blanche"
-                    android:paddingStart="12dp"
-                    android:paddingTop="4dp"
-                    android:paddingEnd="12dp"
-                    android:paddingBottom="4dp"
-                    android:textColor="@color/blanc"
-                    android:textSize="12sp"
-                    tools:text="Chemlali" />
+                        <ImageButton
+                            android:id="@+id/btnSupprimer"
+                            style="@style/BoutonRond"
+                            android:layout_marginStart="10dp"
+                            android:contentDescription="Supprimer"
+                            android:src="@drawable/ic_delete" />
+                    </LinearLayout>
 
-                <TextView
-                    android:id="@+id/tvNom"
-                    style="@style/Texte.Display"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="8dp"
-                    android:textColor="@color/blanc"
-                    tools:text="Jnen El Bir" />
+                    <TextView
+                        android:id="@+id/tvVariete"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:background="@drawable/bg_puce_blanche"
+                        android:paddingStart="12dp"
+                        android:paddingTop="4dp"
+                        android:paddingEnd="12dp"
+                        android:paddingBottom="4dp"
+                        android:textColor="@color/blanc"
+                        android:textSize="12sp"
+                        tools:text="Chemlali" />
 
-                <TextView
-                    android:id="@+id/tvLieu"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="4dp"
-                    android:drawablePadding="6dp"
-                    app:drawableTint="@color/blanc_70"
-                    android:gravity="center_vertical"
-                    android:textColor="@color/blanc_70"
-                    android:textSize="13sp"
-                    app:drawableStartCompat="@drawable/ic_lieu"
-                    tools:text="Sfax, route de Gabès · en sec" />
+                    <TextView
+                        android:id="@+id/tvNom"
+                        style="@style/Texte.Display"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="8dp"
+                        android:textColor="@color/blanc"
+                        tools:text="Jnen El Bir" />
+
+                    <TextView
+                        android:id="@+id/tvLieu"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="4dp"
+                        android:drawablePadding="6dp"
+                        app:drawableTint="@color/blanc_70"
+                        android:gravity="center_vertical"
+                        android:textColor="@color/blanc_70"
+                        android:textSize="13sp"
+                        app:drawableStartCompat="@drawable/ic_lieu"
+                        tools:text="Sfax, route de Gabès · en sec" />
+
+                    <LinearLayout
+                        android:layout_width="match_parent"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="18dp"
+                        android:background="@drawable/bg_carte_sombre"
+                        android:orientation="horizontal"
+                        android:paddingTop="14dp"
+                        android:paddingBottom="14dp">
 
                 <LinearLayout
-                    android:layout_width="match_parent"
+                    android:layout_width="0dp"
                     android:layout_height="wrap_content"
-                    android:layout_marginTop="18dp"
-                    android:background="@drawable/bg_carte_sombre"
-                    android:orientation="horizontal"
-                    android:paddingTop="14dp"
-                    android:paddingBottom="14dp">
+                    android:layout_weight="1"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
 
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center_horizontal"
-                android:orientation="vertical">
+                    <TextView
+                        android:id="@+id/tvArbres"
+                        style="@style/Texte.Chiffre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/blanc"
+                        android:textSize="18sp"
+                        tools:text="0" />
 
-                <TextView
-                    android:id="@+id/tvArbres"
-                    style="@style/Texte.Chiffre"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="@color/blanc"
-                    android:textSize="18sp"
-                    tools:text="0" />
-
-                <TextView
-                    style="@style/Texte.Etiquette"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="Oliviers"
-                    android:textColor="@color/blanc_70" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center_horizontal"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/tvRecolte"
-                    style="@style/Texte.Chiffre"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="@color/blanc"
-                    android:textSize="18sp"
-                    tools:text="0" />
-
-                <TextView
-                    style="@style/Texte.Etiquette"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="Récolté"
-                    android:textColor="@color/blanc_70" />
-            </LinearLayout>
-
-            <LinearLayout
-                android:layout_width="0dp"
-                android:layout_height="wrap_content"
-                android:layout_weight="1"
-                android:gravity="center_horizontal"
-                android:orientation="vertical">
-
-                <TextView
-                    android:id="@+id/tvAvancement"
-                    style="@style/Texte.Chiffre"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:textColor="@color/blanc"
-                    android:textSize="18sp"
-                    tools:text="0" />
-
-                <TextView
-                    style="@style/Texte.Etiquette"
-                    android:layout_width="wrap_content"
-                    android:layout_height="wrap_content"
-                    android:layout_marginTop="2dp"
-                    android:text="Estimation"
-                    android:textColor="@color/blanc_70" />
-            </LinearLayout>
+                    <TextView
+                        style="@style/Texte.Etiquette"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Oliviers"
+                        android:textColor="@color/blanc_70" />
                 </LinearLayout>
-            </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvRecolte"
+                        style="@style/Texte.Chiffre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/blanc"
+                        android:textSize="18sp"
+                        tools:text="0" />
+
+                    <TextView
+                        style="@style/Texte.Etiquette"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Récolté"
+                        android:textColor="@color/blanc_70" />
+                </LinearLayout>
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:gravity="center_horizontal"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:id="@+id/tvAvancement"
+                        style="@style/Texte.Chiffre"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:textColor="@color/blanc"
+                        android:textSize="18sp"
+                        tools:text="0" />
+
+                    <TextView
+                        style="@style/Texte.Etiquette"
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="2dp"
+                        android:text="Estimation"
+                        android:textColor="@color/blanc_70" />
+                </LinearLayout>
+                    </LinearLayout>
+                </LinearLayout>
+            </FrameLayout>
 
             <LinearLayout
                 android:layout_width="match_parent"

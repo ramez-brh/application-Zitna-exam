@@ -36,6 +36,13 @@ object Ui {
         return ContextCompat.getColor(context, if (id != 0) id else R.color.olive)
     }
 
+    /** Photo réelle d'une variété : « v_chemlali » -> res/drawable-nodpi/var_chemlali.jpg. */
+    fun photoVariete(context: Context, nomCouleur: String?): Int {
+        val nom = (nomCouleur ?: "").replace("v_", "var_")
+        val id = context.resources.getIdentifier(nom, "drawable", context.packageName)
+        return if (id != 0) id else R.drawable.amb_oliveraie
+    }
+
     fun teinte(vue: View, couleur: Int) {
         vue.backgroundTintList = ColorStateList.valueOf(couleur)
     }

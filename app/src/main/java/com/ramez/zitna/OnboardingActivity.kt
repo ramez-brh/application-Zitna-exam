@@ -19,11 +19,11 @@ class OnboardingActivity : AppCompatActivity() {
     private data class Page(val image: Int, val titre: String, val texte: String)
 
     private val pages = listOf(
-        Page(R.drawable.ill_olivier, "Chaque olivier compte",
+        Page(R.drawable.amb_recolte, "Chaque olivier compte",
             "Notez vos parcelles et chaque journée de cueillette : kilos, caisses et cueilleurs. Le coût de la main-d'œuvre se calcule tout seul."),
-        Page(R.drawable.ill_moulin, "Le moulin sous contrôle",
+        Page(R.drawable.amb_moulin, "Le moulin sous contrôle",
             "À chaque passage à la maâsra, Zitna calcule votre rendement et vous dit s'il est bon, correct ou faible."),
-        Page(R.drawable.ill_jarre, "Votre huile, jarre par jarre",
+        Page(R.drawable.amb_jarres, "Votre huile, jarre par jarre",
             "Suivez le stock, la 3oula de la famille et vos ventes. Puis laissez le simulateur décider : olives ou huile ?")
     )
 
@@ -46,6 +46,7 @@ class OnboardingActivity : AppCompatActivity() {
         blocPage = findViewById(R.id.blocPage)
         blocFormulaire = findViewById(R.id.blocFormulaire)
         ivIllustration = findViewById(R.id.ivIllustration)
+        ivIllustration.clipToOutline = true   // coins arrondis de la photo
         tvTitre = findViewById(R.id.tvTitre)
         tvTexte = findViewById(R.id.tvTexte)
         btnSuivant = findViewById(R.id.btnSuivant)

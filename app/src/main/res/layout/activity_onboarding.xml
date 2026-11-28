@@ -34,10 +34,12 @@
 
             <ImageView
                 android:id="@+id/ivIllustration"
-                android:layout_width="230dp"
-                android:layout_height="230dp"
+                android:layout_width="match_parent"
+                android:layout_height="280dp"
+                android:background="@drawable/bg_photo"
                 android:contentDescription="@null"
-                android:src="@drawable/ill_olivier" />
+                android:scaleType="centerCrop"
+                android:src="@drawable/amb_recolte" />
 
             <TextView
                 android:id="@+id/tvTitre"

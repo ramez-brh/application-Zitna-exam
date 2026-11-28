@@ -5,6 +5,7 @@ import android.view.LayoutInflater
 import android.view.View
 import android.view.ViewGroup
 import android.widget.BaseAdapter
+import android.widget.ImageView
 import android.widget.TextView
 import com.google.android.material.progressindicator.LinearProgressIndicator
 import com.ramez.zitna.R
@@ -39,7 +40,10 @@ class ParcelleAdapter(private val context: Context) : BaseAdapter() {
 
         h.nom.text = p.nom
         h.info.text = "${p.variete} · ${p.arbres} oliviers · ${if (p.irriguee) "irriguée" else "en sec"}"
-        Ui.teinte(h.pastille, Ui.couleurVariete(context, Varietes.parNom(context, p.variete)?.couleur))
+        val couleur = Varietes.parNom(context, p.variete)?.couleur
+        Ui.teinte(h.pastille, Ui.couleurVariete(context, couleur))
+        h.photo.setImageResource(Ui.photoVariete(context, couleur))
+        h.pastille.clipToOutline = true   // la photo devient ronde
         h.progres.setProgressCompat(pct.coerceIn(0, 100), true)
         h.kg.text = "${Format.kg(recolte)} récoltés"
         h.pct.text = "$pct % de l'estimation"
@@ -48,6 +52,7 @@ class ParcelleAdapter(private val context: Context) : BaseAdapter() {
 
     private class Holder(v: View) {
         val pastille: View = v.findViewById(R.id.vPastille)
+        val photo: ImageView = v.findViewById(R.id.ivPhoto)
         val nom: TextView = v.findViewById(R.id.tvParcelleNom)
         val info: TextView = v.findViewById(R.id.tvParcelleInfo)
         val progres: LinearProgressIndicator = v.findViewById(R.id.progres)

@@ -1,13 +1,14 @@
 package com.ramez.zitna
 
 import android.content.Intent
-import android.content.res.ColorStateList
 import android.os.Bundle
 import android.view.View
+import android.widget.ImageView
 import android.widget.LinearLayout
 import android.widget.TextView
 import android.widget.Toast
 import androidx.appcompat.app.AppCompatActivity
+import androidx.core.graphics.ColorUtils
 import com.google.android.material.dialog.MaterialAlertDialogBuilder
 import com.ramez.zitna.data.Parcelle
 import com.ramez.zitna.data.Recolte
@@ -59,7 +60,10 @@ class ParcelleDetailActivity : AppCompatActivity() {
         parcelle = p
         val variete = Varietes.parNom(this, p.variete)
         val couleur = Ui.couleurVariete(this, variete?.couleur)
-        findViewById<View>(R.id.enteteDetail).backgroundTintList = ColorStateList.valueOf(couleur)
+        findViewById<ImageView>(R.id.ivEntete).setImageResource(Ui.photoVariete(this, variete?.couleur))
+        // voile à la couleur de la variété (opacité ≈ 75 %) pour que le texte blanc reste lisible
+        findViewById<View>(R.id.vVoile).setBackgroundColor(ColorUtils.setAlphaComponent(couleur, 190))
+        findViewById<View>(R.id.cadreEntete).clipToOutline = true
         window.statusBarColor = couleur
 
         findViewById<TextView>(R.id.tvVariete).text = if (variete != null) "${p.variete} · ${variete.rendement}" else p.variete
